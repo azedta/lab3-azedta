@@ -1,0 +1,14 @@
+<div id="outter">
+  <div id="add-section">
+    <input type="text" #myInput />
+    <button (click)="add(myInput.value)">Add</button>
+  </div>
+
+  <br />
+  <br />
+
+  <div id="remove-section" *ngIf="elements.length > 0" #myDo>
+    <app-remove-element *ngFor="let element of elements" [element]="element">
+    </app-remove-element>
+  </div>
+</div>
